@@ -1,0 +1,9 @@
+:root {
+  --font-size-base: 1rem;
+  --color-primary: #3498db;
+  --color-text: #222;
+  --color-bg: #f9f9f9;
+  --color-completed: #aaa;
+  --spacing-small: 0.8rem;
+  --spacing-medium: 1.6rem;
+}

@@ -1,0 +1,22 @@
+.form {
+  display: flex;
+  gap: var(--spacing-small);
+  margin-bottom: var(--spacing-medium);
+}
+
+.input {
+  flex: 1;
+  padding: var(--spacing-small);
+  font-size: var(--font-size-base);
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.button {
+  padding: var(--spacing-small) var(--spacing-medium);
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

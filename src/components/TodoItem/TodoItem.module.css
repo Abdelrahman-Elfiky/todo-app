@@ -1,0 +1,60 @@
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid #ddd;
+  font-size: 1rem;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  flex: 1;
+  gap: 1rem;
+}
+.removeBtn {
+  background: transparent;
+  border: none;
+  color: #e74c3c;
+  font-size: 1.6rem; 
+  cursor: pointer;
+  padding: 0 0.5rem;
+  transition: color 0.2s ease-in-out;
+}
+
+.removeBtn:hover {
+  color: #c0392b;
+}
+
+.checkbox {
+  width: 1.6rem;
+  height: 1.6rem;
+  cursor: pointer;
+}
+
+.text {
+  color: var(--color-text, #222);
+  user-select: none;
+}
+
+.completedText {
+  color: var(--color-completed, #999);
+  text-decoration: line-through;
+  user-select: none;
+}
+
+.removeBtn {
+  background: transparent;
+  border: none;
+  color: #e74c3c;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 0 0.5rem;
+  transition: color 0.2s ease-in-out;
+}
+
+.removeBtn:hover {
+  color: #c0392b;
+}
